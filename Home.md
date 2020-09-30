@@ -21,6 +21,7 @@ Run "New-AsBuiltReport -Target $target -Report VMware.NSX-T -verbose -Credential
 
 
 #Output 
+```powershell
 ----------------------------------------------
  <       As Built Report Configuration      > 
 ----------------------------------------------
@@ -102,3 +103,4 @@ VERBOSE: [ 22:18:48:117 ] [ Document ] - Processing section '164.138.242.232' co
 VERBOSE: [ 22:18:48:151 ] [ Document ] - Document 'VMware NSX-T As Built Report' processing completed.
 VERBOSE: [ 22:18:48:163 ] [ Document ] - Total processing time '3.21' minutes.
 VMware NSX-T As Built Report 'VMware NSX-T As Built Report' has been saved to '.\'.
+```
