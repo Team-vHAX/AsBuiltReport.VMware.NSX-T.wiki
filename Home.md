@@ -269,3 +269,7 @@ Mode                 LastWriteTime         Length Name
 PS /tmp/demo>
 ```
 
+![Cover Page](https://github.com/Team-vHAX/project-code/blob/master/demo_images/Cover.JPG)
+![Table of Contents](https://github.com/Team-vHAX/project-code/blob/master/demo_images/TOC.JPG)
+![Report Page 1](https://github.com/Team-vHAX/project-code/blob/master/demo_images/Report-1.JPG)
+![Report Page 2](https://github.com/Team-vHAX/project-code/blob/master/demo_images/Report-2.JPG)
