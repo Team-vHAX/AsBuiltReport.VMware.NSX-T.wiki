@@ -108,7 +108,7 @@ VMware NSX-T As Built Report 'VMware NSX-T As Built Report' has been saved to '.
 
 ## To run my demo I used.
 ```powershell
-docker run -it --volume=C:\....\HAX\AsBuiltReport.VMware.NSX-T:/root/.local/share/powershell/Modules/AsBuiltReport.VMware.NSX-T/ --volume=C:\....\HAX\vmwarecode-hax:/tmp/demo ctolan/hax-asbuiltreport
+docker run -it --volume=C:\....\HAX\vmwarecode-hax:/tmp/demo ctolan/hax-asbuiltreport
 
 PowerShell 7.0.3
 Copyright (c) Microsoft Corporation. All rights reserved.
@@ -116,7 +116,7 @@ Copyright (c) Microsoft Corporation. All rights reserved.
 https://aka.ms/powershell
 Type 'help' to get help.
 
-Loaded mapped/shared AsBuiltReport.VMware.NSX-T module.
+Loaded fallback (/tmp) copy of AsBuiltReport.VMware.NSX-T likely older than latest.
 Exception: /root/.config/powershell/profile.ps1:14
 Line |
   14 |  Import-module VMware.PowerCLI -WarningAction SilentlyContinue -ErrorA …
@@ -135,7 +135,6 @@ PS /tmp/demo> [pscredential]$credential = New-Object System.Management.Automatio
 PS /tmp/demo> $target = "NSX-T MANAGER"
 PS /tmp/demo> New-AsBuiltReport -Target $target -Report VMware.NSX-T -verbose -Credential $credential -OutputFolderPath ./ -AsBuiltConfigFilePath ./demo-nsxt.json
 VERBOSE: Loading As Built Report configuration from './demo-nsxt.json'.
-VERBOSE: Loading module from path '/root/.local/share/powershell/Modules/AsBuiltReport.VMware.NSX-T/AsBuiltReport.VMware.NSX-T.psm1'.
 VERBOSE: Loading module from path '/tmp/AsBuiltReport.VMware.NSX-T/AsBuiltReport.VMware.NSX-T.psm1'.
 VERBOSE: flipping \ to / for Core, you're welcome.
 VERBOSE: Loading report configuration file from path '/root/.local/share/powershell/Modules/AsBuiltReport.VMware.NSX-T/AsBuiltReport.VMware.NSX-T.json'.
@@ -268,6 +267,5 @@ Mode                 LastWriteTime         Length Name
 -----           10/1/2020 11:12 AM         199569 VMware NSX-T As Built Report.docx
 
 PS /tmp/demo>
-
 ```
 
