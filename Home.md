@@ -97,10 +97,10 @@ VERBOSE: [ 22:15:35:617 ] [ Document ] - Processing table 'Cover Page'.
 VERBOSE: [ 22:15:35:623 ] [ Document ] - Processing page break.
 VERBOSE: [ 22:15:35:624 ] [ Document ] - Processing table of contents 'Table of Contents'.
 VERBOSE: [ 22:15:35:626 ] [ Document ] - Processing page break.
-VERBOSE: [ 22:15:35:711 ] [ Document ] - Connecting to NsxT Manager '164.138.242.232'.
-VERBOSE: [ 22:18:48:075 ] [ Document ] - Processing section '164.138.242.232' started.
+VERBOSE: [ 22:15:35:711 ] [ Document ] - Connecting to NsxT Manager '164.138.X.X'.
+VERBOSE: [ 22:18:48:075 ] [ Document ] - Processing section '164.138.X.X' started.
 VERBOSE: [ 22:18:48:110 ] [ Document ] - NsxManager InfoLevel set at .
-VERBOSE: [ 22:18:48:117 ] [ Document ] - Processing section '164.138.242.232' completed.
+VERBOSE: [ 22:18:48:117 ] [ Document ] - Processing section '164.138.X.X' completed.
 VERBOSE: [ 22:18:48:151 ] [ Document ] - Document 'VMware NSX-T As Built Report' processing completed.
 VERBOSE: [ 22:18:48:163 ] [ Document ] - Total processing time '3.21' minutes.
 VMware NSX-T As Built Report 'VMware NSX-T As Built Report' has been saved to '.\'.
