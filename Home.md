@@ -3,7 +3,7 @@
 Quick start for vHAX team.
 Install Docker
 
-## To run the version in the container
+## To run the version in the container (you really should map a local volume so you can get the report out of the conainer)
 ```
 docker run -it ctolan/hax-asbuiltreport   
 ```
@@ -19,6 +19,11 @@ cd /tmp
 $target = NSX Manager IP
 $Credential = Get-credential
 Run "New-AsBuiltReport -Target $target -Report VMware.NSX-T -verbose -Credential $credential -OutputFolderPath .\"
+```
+Now unless you mapped a local volume to /tmp you wont have a copy of the report after you exit.
+
+```powershell
+--volume=C:\....\HAX\vmwarecode-hax:/tmp/demo
 ```
 
 ## Output 
