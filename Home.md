@@ -18,7 +18,8 @@ docker run -it --volume=C:\....PATH to your Repo\AsBuiltReport.VMware.NSX-T:/roo
 cd /tmp
 $target = NSX Manager IP
 $Credential = Get-credential
-Run "New-AsBuiltReport -Target $target -Report VMware.NSX-T -verbose -Credential $credential -OutputFolderPath .\"
+Set-PowerCLIConfiguration -InvalidCertificateAction Ignore -Confirm:$false # for self-signed certs
+New-AsBuiltReport -Target $target -Report VMware.NSX-T -verbose -Credential $credential -OutputFolderPath .
 ```
 Now unless you mapped a local volume to /tmp you wont have a copy of the report after you exit.
 
