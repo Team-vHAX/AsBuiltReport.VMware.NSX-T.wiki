@@ -268,6 +268,8 @@ Mode                 LastWriteTime         Length Name
 
 PS /tmp/demo>
 ```
+# The Report output
+Found in the folder you mapped into the container.
 
 ![Cover Page](https://github.com/Team-vHAX/project-code/blob/master/demo_images/Cover.JPG)
 ![Table of Contents](https://github.com/Team-vHAX/project-code/blob/master/demo_images/TOC.JPG)
