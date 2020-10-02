@@ -3,7 +3,7 @@
 Quick start for vHAX team.
 Install Docker
 
-## To run the version in the container (you really should map a local volume so you can get the report out of the conainer)
+## To run the version in the container (you really should map a local volume so you can get the report out of the container)
 ```
 docker run -it ctolan/hax-asbuiltreport   
 ```
